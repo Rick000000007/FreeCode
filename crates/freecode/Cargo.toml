@@ -1,0 +1,46 @@
+[package]
+name = "freecode"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "FreeCode - A universal AI-powered coding assistant CLI"
+
+[[bin]]
+name = "freecode"
+path = "src/main.rs"
+
+[dependencies]
+freecode-core = { workspace = true }
+freecode-ai = { workspace = true }
+freecode-agent = { workspace = true }
+freecode-tools = { workspace = true }
+freecode-repo = { workspace = true }
+freecode-ui = { workspace = true }
+freecode-mcp = { workspace = true }
+freecode-plugin = { workspace = true }
+freecode-telemetry = { workspace = true }
+
+clap = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+reqwest = { workspace = true }
+futures = { workspace = true }
+crossterm = { workspace = true }
+colored = { workspace = true }
+dirs = { workspace = true }
+inquire = { workspace = true }
+async-trait = { workspace = true }
+indicatif = "0.17"
+async-channel = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
+pretty_assertions = { workspace = true }
+assert_cmd = "2.0"
+predicates = "3.1"

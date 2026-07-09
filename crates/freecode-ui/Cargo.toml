@@ -1,0 +1,26 @@
+[package]
+name = "freecode-ui"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Terminal UI, markdown rendering, and syntax highlighting for FreeCode"
+
+[dependencies]
+freecode-core = { workspace = true }
+
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+pulldown-cmark = { workspace = true }
+syntect = { workspace = true }
+unicode-width = { workspace = true }
+ansi_term = { workspace = true }
+colored = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
+futures = { workspace = true }
+
+[dev-dependencies]
+tokio-test = "0.4"

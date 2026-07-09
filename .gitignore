@@ -1,0 +1,35 @@
+# Rust build artifacts
+/target/
+**/target/
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test artifacts
+/test-output/
+/tmp/
+*.tmp
+
+# Configuration with secrets
+.freecode/
+config.local.toml
+
+# Logs
+*.log
+/logs/
+
+# Coverage
+coverage/
+*.profraw
+
+# Documentation build
+doc/book/
+
+# Plugin development
+*.fc-plugin

@@ -1,0 +1,28 @@
+[package]
+name = "freecode-agent"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Autonomous agent engine for FreeCode"
+
+[dependencies]
+freecode-core = { workspace = true }
+freecode-ai = { workspace = true }
+freecode-tools = { workspace = true }
+
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+futures = { workspace = true }
+tracing = { workspace = true }
+async-trait = { workspace = true }
+async-channel = { workspace = true }
+
+[dev-dependencies]
+tokio-test = "0.4"
+tempfile = { workspace = true }
+pretty_assertions = { workspace = true }

@@ -1,0 +1,24 @@
+[package]
+name = "freecode-plugin"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Plugin SDK for extending FreeCode"
+
+[dependencies]
+freecode-core = { workspace = true }
+freecode-ai = { workspace = true }
+
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+libloading = { workspace = true }
+async-channel = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
